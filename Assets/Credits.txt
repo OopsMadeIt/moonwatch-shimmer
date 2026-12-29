@@ -1,0 +1,15 @@
+﻿月泊星河 · 微闪 17.9   /   Moonwatch Shimmer
+
+风声按银丝运动由守拙渲染，混入 Lumina 的衣料实录。Foley_Clothes_Jacket_Whoosh_Sequence_Stereo.wav，作者 Nox_Sound，CC0。经过节选、变速、滤波和混音。
+https://freesound.org/people/Nox_Sound/sounds/495390/
+
+星屑使用 Small Metal Wind Chime 001，作者 nlux，依据 CC BY 4.0 使用。经过节选、调速、淡化、增益调整和混音。
+https://freesound.org/people/nlux/sounds/620954/
+https://creativecommons.org/licenses/by/4.0/
+
+配乐《星月轻舞》由作者使用 Suno 生成。收录 16.2 秒选段，经过均衡、淡入淡出处理。混音时根据各语言的对白位置调整音乐音量。
+
+ANGLE 2.1.26821 (4c0ae3917d4f) · ANGLE-LICENSE.txt
+Zstandard 1.5.7 · zstd-LICENSE.txt
+原工程许可证随附。插画、配音、配乐、音效和品牌各有权属，随附代码许可证不代表取得全部素材的公开发行许可。
+本程序为独立开屏作品，与 Antigravity 官方无关。

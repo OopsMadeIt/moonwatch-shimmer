@@ -1,0 +1,7 @@
+# Byte-exact source and assets on Windows and Unix.
+* -text
+*.dll binary
+*.rgba binary
+*.ico binary
+*.wav binary
+*.jpg binary

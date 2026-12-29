@@ -1,0 +1,10 @@
+LIBRARY libzstd.dll
+EXPORTS
+ZSTD_createCCtx
+ZSTD_freeCCtx
+ZSTD_CCtx_setParameter
+ZSTD_compress2
+ZSTD_decompressDCtx
+ZSTD_createDCtx
+ZSTD_freeDCtx
+ZSTD_isError
